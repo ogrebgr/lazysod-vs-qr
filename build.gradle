@@ -1,0 +1,32 @@
+plugins {
+    id 'application'
+    id 'org.jetbrains.kotlin.jvm' version '2.4.21'
+}
+
+group = 'com.bolyartech'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'com.goterl:lazysodium-java:5.1.4'
+    api "javax.inject:javax.inject:1"
+    implementation("org.bouncycastle:bcprov-jdk18on:1.87")
+    testImplementation 'org.jetbrains.kotlin:kotlin-test'
+}
+
+kotlin {
+    jvmToolchain(25)
+}
+
+application {
+    mainClass = 'com.bolyartech.MainKt'
+    applicationDefaultJvmArgs = ["-server"]
+}
+
+
+test {
+    useJUnitPlatform()
+}
