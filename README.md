@@ -2,4 +2,4 @@
 
 The purpose ot this project is to compare the performance of the two algorithms (and respective implementations).
 
-[https://kibersigurnost.eu/2026/12/07/https-kibersigurnost-eu-2026-12-07-comparing-performance-lazysodium-java-kotlin-ed25519-ml-dsa-65/]Blog article showing the results of the comparison.
+[Blog article showing the results](https://kibersigurnost.eu/2026/12/07/https-kibersigurnost-eu-2026-12-07-comparing-performance-lazysodium-java-kotlin-ed25519-ml-dsa-65/])
