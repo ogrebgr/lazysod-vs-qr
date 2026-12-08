@@ -23,7 +23,7 @@ kotlin {
 
 application {
     mainClass = 'com.bolyartech.MainKt'
-    applicationDefaultJvmArgs = ["-server"]
+    applicationDefaultJvmArgs = ["-server", "--enable-native-access=ALL-UNNAMED"]
 }
 
 
